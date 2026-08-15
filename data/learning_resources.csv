@@ -1,0 +1,49 @@
+skill,level,resource,description
+Python,Beginner,Python Basics,Learn Python syntax variables loops functions and data structures
+Python,Intermediate,Intermediate Python,Practice modules files exceptions OOP and advanced functions
+Python,Advanced,Advanced Python,Learn decorators generators APIs testing and advanced programming
+SQL,Beginner,SQL Fundamentals,Learn SELECT WHERE GROUP BY ORDER BY and basic queries
+SQL,Intermediate,Intermediate SQL,Learn JOIN subqueries CTEs window functions and aggregation
+SQL,Advanced,Advanced SQL,Learn query optimization stored procedures and advanced database concepts
+Statistics,Beginner,Statistics Fundamentals,Learn mean median variance probability and distributions
+Statistics,Intermediate,Intermediate Statistics,Learn hypothesis testing correlation regression and statistical inference
+Statistics,Advanced,Advanced Statistics,Learn advanced probability statistical modeling and experimental design
+Excel,Beginner,Excel Fundamentals,Learn formulas functions tables sorting filtering and basic charts
+Excel,Intermediate,Advanced Excel,Learn pivot tables lookup functions dashboards and data analysis
+Excel,Advanced,Excel Advanced Analysis,Learn advanced formulas automation and complex data models
+Power_BI,Beginner,Power BI Fundamentals,Learn data loading basic charts dashboards and reports
+Power_BI,Intermediate,Power BI Data Analysis,Learn Power Query DAX relationships and interactive dashboards
+Power_BI,Advanced,Advanced Power BI,Learn advanced DAX data modeling and enterprise reporting
+Tableau,Beginner,Tableau Fundamentals,Learn basic visualization dashboards filters and charts
+Tableau,Intermediate,Intermediate Tableau,Learn calculated fields parameters dashboards and advanced visualizations
+Tableau,Advanced,Advanced Tableau,Learn advanced analytics dashboard design and optimization
+Machine_Learning,Beginner,Machine Learning Fundamentals,Learn supervised learning regression classification and model evaluation
+Machine_Learning,Intermediate,Intermediate Machine Learning,Learn feature engineering ensemble methods cross validation and hyperparameter tuning
+Machine_Learning,Advanced,Advanced Machine Learning,Learn advanced algorithms model optimization and production ML
+Data_Analysis,Beginner,Data Analysis Fundamentals,Learn data cleaning exploration and basic visualization
+Data_Analysis,Intermediate,Intermediate Data Analysis,Learn exploratory analysis statistical analysis and advanced visualization
+Data_Analysis,Advanced,Advanced Data Analysis,Learn advanced analytical methods experimentation and predictive analysis
+Cloud,Beginner,Cloud Fundamentals,Learn cloud computing storage networking and basic cloud services
+Cloud,Intermediate,Cloud Engineering,Learn virtual machines containers databases networking and deployment
+Cloud,Advanced,Advanced Cloud,Learn cloud architecture security scalability and distributed systems
+Linux,Beginner,Linux Fundamentals,Learn terminal commands files permissions processes and basic shell usage
+Linux,Intermediate,Intermediate Linux,Learn shell scripting processes networking services and system administration
+Linux,Advanced,Advanced Linux,Learn system administration security automation and performance optimization
+Git,Beginner,Git Fundamentals,Learn repositories commits branches merges and basic Git workflow
+Git,Intermediate,Git Collaboration,Learn branching strategies pull requests rebasing and collaboration
+Git,Advanced,Advanced Git,Learn advanced workflows automation hooks and repository management
+Communication,Beginner,Communication Fundamentals,Practice clear writing presentations listening and professional communication
+Communication,Intermediate,Professional Communication,Improve presentations teamwork documentation and workplace communication
+Communication,Advanced,Leadership Communication,Develop negotiation leadership stakeholder management and public speaking
+Problem_Solving,Beginner,Problem Solving Fundamentals,Practice logical thinking algorithms debugging and structured problem solving
+Problem_Solving,Intermediate,Advanced Problem Solving,Practice complex problems analytical thinking and decision making
+Problem_Solving,Advanced,Expert Problem Solving,Develop advanced reasoning system thinking and complex decision making
+Business,Beginner,Business Fundamentals,Learn business models markets customers and basic finance
+Business,Intermediate,Business Analysis,Learn business strategy requirements processes and data driven decisions
+Business,Advanced,Business Strategy,Learn strategic planning financial analysis and organizational decision making
+Creativity,Beginner,Creative Thinking,Practice brainstorming ideation and alternative solutions
+Creativity,Intermediate,Applied Creativity,Develop innovation design thinking and creative problem solving
+Creativity,Advanced,Innovation Strategy,Learn innovation management product ideation and strategic creativity
+Project_Management,Beginner,Project Management Fundamentals,Learn project planning scope scheduling risks and basic project management
+Project_Management,Intermediate,Project Management,Learn Agile Scrum risk management budgeting and stakeholder management
+Project_Management,Advanced,Advanced Project Management,Learn portfolio management leadership strategic planning and complex projects
